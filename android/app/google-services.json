@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "866824632403",
+    "project_id": "final-project-login-screen",
+    "storage_bucket": "final-project-login-screen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866824632403:android:6c91742580c950009d6ea6",
+        "android_client_info": {
+          "package_name": "com.example.final_projectlogin_screen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4gpIetPfMNe4dPgY4mZzdliEQb2NwXOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866824632403:android:e863ee88be91ef6f9d6ea6",
+        "android_client_info": {
+          "package_name": "com.example.smart_traveler1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4gpIetPfMNe4dPgY4mZzdliEQb2NwXOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
